@@ -3,7 +3,7 @@ package pro1;
 
 import java.util.Scanner;
 
-public class CumulativeMarksSheet {
+public class cumulativeMarksSheet {
     public static void main(String[] args) {
 
         Scanner scanner = new Scanner(System.in);
